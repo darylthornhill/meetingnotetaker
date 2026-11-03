@@ -6,6 +6,54 @@
         <description>Auto-update feed for Meeting-note-taker.</description>
         <language>en</language>
         <item>
+            <title>0.1.20</title>
+            <pubDate>Tue, 03 Nov 2026 21:01:36 +0000</pubDate>
+            <sparkle:version>22</sparkle:version>
+            <sparkle:shortVersionString>0.1.20</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h2>Better transcripts</h2>
+                <ul>
+                <li><strong>Parakeet Ultra replaces Parakeet v3.</strong> It writes acronyms and product names more correctly, for example "CSP" and "SEO schema". The first meeting after the update downloads the new model once (about 630 MB).</li>
+                <li>FluidAudio 0.17.7: custom vocabulary words are put in the correct place in the transcript.</li>
+                </ul>
+                
+                <h2>Microphone fix for headsets</h2>
+                <ul>
+                <li><strong>Your side of the call is saved again with AirPods, headsets and speakerphones.</strong> Before, some of these devices gave an empty microphone recording. Live transcription was not affected, but the saved recording and the final transcript lost your voice. Loka now always saves the microphone in a format that works.</li>
+                </ul>
+                
+                <h2>People in the room</h2>
+                <ul>
+                <li><strong>People in the room with you get their own lines</strong> ("Speaker in room A") and are not counted as you.</li>
+                <li>Call audio that comes back through your speakers is not counted as a person in the room.</li>
+                </ul>
+                
+                <h2>More accurate names and actions</h2>
+                <ul>
+                <li>Loka gives a speaker a name only when people say that name to them at least twice.</li>
+                <li>Speakers with no name keep their label in the notes, not a guessed name.</li>
+                <li>A summary can no longer lose the first character of its answer.</li>
+                <li>A model reply that repeats itself is stopped early.</li>
+                </ul>
+                
+                <h2>New: evidence-checked summaries (experimental)</h2>
+                <ul>
+                <li>Settings &rarr; Summaries &rarr; Summary engine. This engine keeps only the actions and decisions that it can match to the words in the transcript. Ideas that are not certain go under Possible actions. It is slower and can miss decisions, so Classic stays the default.</li>
+                </ul>
+                
+                <h2>Other</h2>
+                <ul>
+                <li>"Open Loka" and clicks on notifications now bring the Loka window to the front.</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/darylthornhill/loka/releases/download/v0.1.20/Loka-0.1.20.zip"
+                length="25090465"
+                type="application/octet-stream"
+                sparkle:edSignature="NkTeb6VcSsl7jHWR/hsU5xG7tXYx8elTS8ztPPa8LP73TktPTf8Ea2HPSwB4x4/uNmOxK2Otc2F/kzBWfdT1AA=="/>
+        </item>
+        <item>
             <title>0.1.19</title>
             <pubDate>Tue, 13 Oct 2026 08:50:58 +0000</pubDate>
             <sparkle:version>21</sparkle:version>
