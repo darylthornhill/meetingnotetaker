@@ -6,6 +6,31 @@
         <description>Auto-update feed for Meeting-note-taker.</description>
         <language>en</language>
         <item>
+            <title>0.1.21</title>
+            <pubDate>Wed, 04 Nov 2026 11:31:48 +0000</pubDate>
+            <sparkle:version>23</sparkle:version>
+            <sparkle:shortVersionString>0.1.21</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h2>Fewer lost words in transcripts</h2>
+                <ul>
+                <li><strong>Words at the joins between audio windows are kept.</strong> Loka now uses FluidAudio 0.18.2. It recovers speech at the start of a recording and short gaps between words that were dropped before. On a 35-minute test meeting, the transcript kept about 2% more words.</li>
+                <li>Custom vocabulary keeps the punctuation around a replaced word, and no longer changes a word that the speech model heard clearly.</li>
+                <li>If a model download stops part way, it continues from where it stopped.</li>
+                </ul>
+                
+                <h2>Speakers</h2>
+                <ul>
+                <li>Speaker detection works the same as before. FluidAudio 0.18.2 changed a default for overlapping speech, and Loka keeps the old behaviour so each moment still has one speaker.</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/darylthornhill/loka/releases/download/v0.1.21/Loka-0.1.21.zip"
+                length="25623923"
+                type="application/octet-stream"
+                sparkle:edSignature="qxbH93Io49tMzIymclDFkxhKannHtHwsS486EfiNvjcXEdz8pxlIWbumlhLVxgBwgqT8zHyawiYI3D62OHKFCQ=="/>
+        </item>
+        <item>
             <title>0.1.20</title>
             <pubDate>Tue, 03 Nov 2026 21:01:36 +0000</pubDate>
             <sparkle:version>22</sparkle:version>
